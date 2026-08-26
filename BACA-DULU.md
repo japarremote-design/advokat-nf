@@ -1,4 +1,4 @@
-# Website Kantor Hukum Nurul Fariati 'n Partners
+# Website Kantor Hukum Nurul Fariati, SH. 'n Partners
 
 Isi folder ini:
 
@@ -9,10 +9,11 @@ Isi folder ini:
 | `favicon.png`, `apple-touch-icon.png` | Ikon di tab browser dan layar utama HP |
 | `robots.txt`, `sitemap.xml` | Supaya Google mudah mengindeks situs |
 
-## 1. Ganti domain
+## 1. Domain
 
-Buka `index.html`, cari `https://sahabathukum.id`, ganti **semuanya** dengan domain Anda
-(mis. `https://nfpartners.co.id`). Lakukan hal yang sama di `robots.txt` dan `sitemap.xml`.
+Berkas ini sudah disetel untuk `https://nfpartners.vercel.app`. Kalau nanti pindah ke
+domain sendiri (mis. `https://nfpartners.co.id`), cari `https://nfpartners.vercel.app`
+di `index.html`, `robots.txt`, dan `sitemap.xml`, lalu ganti semuanya.
 
 Ini wajib: WhatsApp dan Facebook tidak bisa membaca alamat gambar yang relatif —
 alamat `og:image` harus lengkap `https://...`.
