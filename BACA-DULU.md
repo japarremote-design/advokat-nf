@@ -1,4 +1,4 @@
-# Website Kantor Hukum Nurul Fariati, SH. 'n Partners
+# Website Kantor Hukum Nurul Fariati, SH. and Partners
 
 Isi folder ini:
 
