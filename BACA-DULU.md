@@ -11,8 +11,8 @@ Isi folder ini:
 
 ## 1. Domain
 
-Berkas ini sudah disetel untuk `https://nurulfa-id.vercel.app`. Kalau nanti pindah ke
-domain sendiri (mis. `https://nfpartners.co.id`), cari `https://nurulfa-id.vercel.app`
+Berkas ini sudah disetel untuk `https://nurulfa.id`. Kalau nanti pindah ke
+domain sendiri (mis. `https://nfpartners.co.id`), cari `https://nurulfa.id`
 di `index.html`, `robots.txt`, dan `sitemap.xml`, lalu ganti semuanya.
 
 Ini wajib: WhatsApp dan Facebook tidak bisa membaca alamat gambar yang relatif —
